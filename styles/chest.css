@@ -134,6 +134,8 @@
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+    /* Core hides the overflow, which cut off the footer on short screens. */
+    overflow-y: auto;
 }
 
 .dhl-trade,

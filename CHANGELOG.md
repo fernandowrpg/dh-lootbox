@@ -3,6 +3,10 @@
 Cada seção `## X.Y.Z` vira as notas da release `vX.Y.Z` (veja `.github/workflows/release.yml`).
 Ao subir a versão no `module.json`, adicione a seção dela aqui no mesmo commit.
 
+## 1.8.1
+
+- Corrigido: a tabela de preços e o balcão de troca agora rolam quando não cabem na tela. Antes o rodapé, com "Preços do livro" e "Salvar", ficava cortado.
+
 ## 1.8.0
 
 - Novo: a **tabela de preços padrão** já vem preenchida com a tabela "Custos Médios" do livro básico (p. 165). Armas e armaduras custam 3 punhados · 1,5 bolsa · 7,5 bolsas · 1,5 baú nos Tiers 1–4. O loot segue a mesma escala, e os consumíveis custam 2 punhados · 5 punhados · 2 bolsas · 5 bolsas. A lojista paga cerca de metade disso.
